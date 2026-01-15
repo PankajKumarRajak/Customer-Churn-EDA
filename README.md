@@ -1,3 +1,9 @@
+## Dataset Files
+
+- telco_churn_raw.csv → Original dataset  
+- cleaned_telco_churn.csv → Cleaned dataset after preprocessing
+
+
 # Customer Churn Analysis and Prediction using Python 
 📓 Notebook: [Customer Churn Analysis](Customer_Churn_Analysis.ipynb)
 
