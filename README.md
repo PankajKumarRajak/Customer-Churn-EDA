@@ -1,4 +1,6 @@
 # Customer Churn Analysis and Prediction using Python 
+📓 Notebook: [Customer Churn Analysis](Customer_Churn_Analysis.ipynb)
+
 
 This project focuses on analyzing customer churn in the telecom industry using Python.  
 The goal is to understand why customers leave and identify high-risk customer segments using data analysis.
